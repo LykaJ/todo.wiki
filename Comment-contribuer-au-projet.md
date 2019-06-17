@@ -87,3 +87,51 @@ Pour peu que ta feature soit en plus assez technique, il devient vite compliqué
 
 Pour ce faire, il est demandé à chacun de nous de créer des minis documentations qui relatent d’une feature en particulier, en plus de l’ajout de documentation dans le code.
 
+# Pérenniser la qualité de l’application
+
+Afin de garder un oeil sur la qualité de l’application, nous avons utilisons un outil de relecture du code, qui nous permet de savoir si les nouvelles PR comportent des erreurs majeures, et ce qu’il faut modifier pour obtenir un code de bonne qualité.
+
+Tu trouveras l’analyse ici. A chaque nouveau commit, ou nouvelle PR, regardes les résultats de l’analyse pour savoir si tu n’as pas fait d’erreur majeure. Si l’analyse remonte de mauvaise résultat, corrige-les avant de passer à une autre feature.
+
+Nous aimons aussi analyser les performances de notre application à l’aide de BlackFire. Cet outil nous permet de vérifier les performances de notre application. 
+
+## Suivre la qualité du code
+
+Pour suivre la qualité du code, nous utilisons Codacy. Je te laisse te rendre sur ce lien. 
+
+Tu peux voir différents outils d’analyse du code. Pour t’orienter, suis les indications suivantes. Ce qu’il faut regarder :
+1. La note totale du projet, représenter par un macaron contenant une lettre.
+1. L’onglet **Security**, afin de t’assurer qu’il n’y ait pas de problème majeur lié à la sécurité.
+1. Le tableau des **issues breakdowns**. Il te permet de mieux te rendre compte des domaines dans lesquels l’analyse rencontre des erreurs, et ce qu’il faut améliorer. Tu peux cliquer sur les catégories du tableau pour qu’il filtre les messages d’erreur.
+
+Tu peux suivre les erreurs indiquées et les résoudre au fur et à mesure de ton travail.
+
+**Note: Codacy remonte parfois des erreurs liées à Symfony. Tu ne peux donc rien y faire, tu peux les ignorer.**
+
+## Analyser les performances
+
+Pour tester les performances de l’application, nous utilisons BlackFire. 
+BlackFire te permet de voir les performances de ton application à différents niveaux :
+1. Le temps de réponse de la requête HTTP.
+1. Le I/O wait qui correspond au temps d’attente du système pour l’écriture ou la lecture des données.
+1. Le temps de réponse du CPU.
+1. Les Network Calls.
+1. Le temps liés aux requêtes SQL.
+
+Cette analyse récupère les performances sur l’ensemble des fichiers de l’application. Cependant, certains, et pas de moindre, car il s’agit généralement de ceux qui prennent le plus de ressources, sont en fait des fichiers relatifs à Symfony. Ne pouvant pas modifier ces fichiers là, il faut donc se rabattre sur ceux que l’on peut modifier, c’est-à-dire ceux qui contiennent notre application.
+
+Pour connaître les statistiques de fichiers que tu peux modifier, recherches ta feature, ou ton fichier dans la barre de recherche. Puis clique sur le nom du fichier dans le tableau.
+
+BlackFire te montre alors un tableau détaillé avec les données de performances pour ta feature.
+
+***
+
+# Tester l’application
+
+Afin de s’assurer que l’application fonctionne correctement, et éviter les régressions, nous avons implémenter des tests unitaires et fonctionnels à l’aide de PHPUnit.
+
+Cela signifie qu’à chaque ajout ou modification de code, il te faudra vérifier que les tests fonctionnent toujours et en implémenter de nouveau si nécessaire.
+
+Il est important de tester l’application et de s’assurer que les tests ne sont pas “cassés” lors de la modification de code. 
+Tu trouveras tous les tests dans le dossiers /tests du projet.
+
