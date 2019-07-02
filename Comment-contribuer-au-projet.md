@@ -38,7 +38,7 @@ Cela semble logique, mais répartir le travail dans une équipe est un sujet tr�
 
 Bien sûr, tout le monde ne travaille pas au même rythme. Il faut donc s’adapter à chacun. De fait, une personne qui travaille vite peut s’occuper de plus de tâches qu’une personne qui travaille moins vite. 
 
-Cependant, ce qui compte, ce n’est pas la quantité, mais la qualité. Tu connais sûrement le concept du LESS IS MORE. Travaille à ton rythme, mais fais en sorte que ton travail soit de qualité.
+Cependant, ce qui compte, ce n’est pas la quantité, mais la qualité. Tu connais sûrement le concept du **LESS IS MORE**. Travaille à ton rythme, mais fais en sorte que ton travail soit de qualité.
 
 ## Respecter les règles de nommage
 
