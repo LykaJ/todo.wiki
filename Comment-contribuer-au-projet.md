@@ -49,7 +49,7 @@ Pour que l’on se perde pas dans nos fichiers ou nos fonctions, il est importan
 1. Nommer les PR de manière à ce que l’on comprenne quel module ou fonctions sont travaillé(s). Les PR doivent être rédigées en anglais et les titres et corps doivent être parlant, concis et résumer le travail effectué.
 1. Nommer les branches de la manière suivante : feature/branch-name ou bug/branch-name.
 
-** Note: Il faut créer une branche par issue afin de conserver l'homogénéité entre les issues et les commits.**
+**Note: Il faut créer une branche par issue afin de conserver l'homogénéité entre les issues et les commits.**
 
 Nous utilisons PhpStorm pour le développement avec le plugin Symfony intégré. De fait, php-cs-fixer (le plugin de gestion des PSR) est déjà installé. PhpStorm te proposera déjà une indentation et un nommage suivant les règles de PSR. Cependant, si tu ne souhaites pas utiliser PhpStorm, assure toi d'installer php-cs-fixer.
 
@@ -69,7 +69,7 @@ Mais il est surtout important de garder une trace claire du travail effectué. E
 
 Pour nous aider à documenter le développement de notre application, nous créons généralement des issues sur le repository GitHub du projet. Ainsi, à chaque commit, on peut lier le commit à l’issue concernée, ce qui se trouve être très utile. 
 
-** Note: Quoiqu'il arrive, les messages de commits doivent être rédigés en anglais. Le français dans le code, c'est le mal !!!**
+**Note: Quoiqu'il arrive, les messages de commits doivent être rédigés en anglais. Le français dans le code, c'est le mal !!!**
 
 Voici donc les étapes à réaliser avant de commit une nouvelle feature :
 1. Créer l’issue liée à la feature, en s’assurant que celle-ci n’existe pas déjà.
