@@ -46,8 +46,12 @@ Pour que l’on se perde pas dans nos fichiers ou nos fonctions, il est importan
 
 1. **Respecter les règles de PSR 1-2** (je mets celui-là en gras tellement c’est important)
 1. Nommer les fonctions pour ce qu’elles font vraiment mais en restant concis. Rien de pire qu’une fonction à rallonge.
-1. Nommer les PR de manière à ce que l’on comprenne quel module ou fonctions sont travaillé(s).
-1. Nommer les branches de la manière suivante : users-DATE si celle-ci contient des PR liées aux utilisateurs.
+1. Nommer les PR de manière à ce que l’on comprenne quel module ou fonctions sont travaillé(s). Les PR doivent être rédigées en anglais et les titres et corps doivent être parlant, concis et résumer le travail effectué.
+1. Nommer les branches de la manière suivante : feature/branch-name ou bug/branch-name.
+
+Note: Il faut créer une branche par issue afin de conserver l'homogénéité entre les issues et les commits.
+
+Nous utilisons PhpStorm pour le développement avec le plugin Symfony intégré. De fait, php-cs-fixer (le plugin de gestion des PSR) est déjà installé. PhpStorm te proposera déjà une indentation et un nommage suivant les règles de PSR. Cependant, si tu ne souhaites pas utiliser PhpStorm, assure toi d'installer php-cs-fixer.
 
 Si tu as des questions, ou que tu n’es pas sûr(e) sur un point, mieux vaut demander que se tromper ;)
 
@@ -63,7 +67,9 @@ Garder une trace de ce qui a été fait, et de ce qui est en développement est 
 
 Mais il est surtout important de garder une trace claire du travail effectué. En effet, s’il est impossible de s’y retrouver dans les différents commits ajoutés à l’application et de savoir ce qu’il a été fait à quel moment, garder une trace devient de fait sans intérêt.
 
-Pour nous aider à documenter le développement de notre application, nous créons généralement des issues sur le repository GitHub du projet. Ainsi, à chaque commit, on peut lier le commit à l’issue concernée, ce qui se trouve être très utile.
+Pour nous aider à documenter le développement de notre application, nous créons généralement des issues sur le repository GitHub du projet. Ainsi, à chaque commit, on peut lier le commit à l’issue concernée, ce qui se trouve être très utile. 
+
+Note: Quoiqu'il arrive, les messages de commits doivent être rédigés en anglais. Le français dans le code, c'est le mal !!!
 
 Voici donc les étapes à réaliser avant de commit une nouvelle feature :
 1. Créer l’issue liée à la feature, en s’assurant que celle-ci n’existe pas déjà.
