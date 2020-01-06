@@ -24,7 +24,7 @@ Bien que nous sommes une petite équipe, chaque développeur a ses préférences
 Et, tu le sais déjà, moins le code est homogène et plus il est facile de créer des bugs, et de rendre la maintenance difficile. Aussi, il faut éviter qu’un seul collègue se retrouve avec une charge trop importante de travail, ce qui risque de l’entraîner à bâcler son travail.
 
 Afin d’éviter tous ces problèmes, voici comment on fonctionne :
-* On se répartis les tâches en fonction des emplois du temps des différents collègues
+* On se réparti les tâches en fonction des emplois du temps des différents collègues
 * On respecte quelques règles de nommage
 * On rédige des messages clairs et concis à chaque commit git
 * On relit les Pull Request (PR) des autres collègues pour s’assurer que l’on ne va pas push des erreurs
