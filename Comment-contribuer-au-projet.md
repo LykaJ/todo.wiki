@@ -19,14 +19,14 @@ Maintenant que tu fais partie de l’équipe, tu dois t’informer de quelques r
 
 ## Gérer le code existant
 
-Bien que nous sommes une petite équipe, chaque développeur à ses préférences, ses idées, son caractère. Et il est très facile de se perdre dans notre code si chacun d’entre nous décide de travailler à sa façon, sans respecter les règles déjà en place.
+Bien que nous sommes une petite équipe, chaque développeur a ses préférences, ses idées, son caractère. Et il est très facile de se perdre dans notre code si chacun d’entre nous décide de travailler à sa façon, sans respecter les règles déjà en place.
 
 Et, tu le sais déjà, moins le code est homogène et plus il est facile de créer des bugs, et de rendre la maintenance difficile. Aussi, il faut éviter qu’un seul collègue se retrouve avec une charge trop importante de travail, ce qui risque de l’entraîner à bâcler son travail.
 
 Afin d’éviter tous ces problèmes, voici comment on fonctionne :
 * On se répartis les tâches en fonction des emplois du temps des différents collègues
 * On respecte quelques règles de nommage
-* On rédige des messages clair et concis à chaque commit git
+* On rédige des messages clairs et concis à chaque commit git
 * On relit les Pull Request (PR) des autres collègues pour s’assurer que l’on ne va pas push des erreurs
 * On aide ses collègues en cas de blocage sur un sujet
 
@@ -34,7 +34,7 @@ Parmi toutes ces règles, certaines ont un intérêt à être expliquées. C’e
 
 ## Répartir les tâches
 
-Cela semble logique, mais répartir le travail dans une équipe est un sujet très important. Une mauvaise répartition entraîne des tensions inter équipe, ce qui impacte la productivité et la progression du développement.
+Cela semble logique, mais répartir le travail dans une équipe est un sujet très important. Une mauvaise répartition entraîne des tensions inter-équipe, ce qui impacte la productivité et la progression du développement.
 
 Bien sûr, tout le monde ne travaille pas au même rythme. Il faut donc s’adapter à chacun. De fait, une personne qui travaille vite peut s’occuper de plus de tâches qu’une personne qui travaille moins vite. 
 
@@ -46,7 +46,7 @@ Pour que l’on se perde pas dans nos fichiers ou nos fonctions, il est importan
 
 1. **Respecter les règles de PSR 1-2** (je mets celui-là en gras tellement c’est important)
 1. Nommer les fonctions pour ce qu’elles font vraiment mais en restant concis. Rien de pire qu’une fonction à rallonge.
-1. Nommer les PR de manière à ce que l’on comprenne quel module ou fonctions sont travaillé(s). Les PR doivent être rédigées en anglais et les titres et corps doivent être parlant, concis et résumer le travail effectué.
+1. Nommer les PR de manière à ce que l’on comprenne quel module ou fonctions sont travaillé(es). Les PR doivent être rédigées en anglais et les titres et corps doivent être parlant, concis et résumer le travail effectué.
 1. Nommer les branches de la manière suivante : feature/branch-name ou bug/branch-name.
 
 **Note: Il faut créer une branche par issue afin de conserver l'homogénéité entre les issues et les commits.**
@@ -83,21 +83,21 @@ Voici donc les étapes à réaliser avant de commit une nouvelle feature :
 ## Gérer l’ajout et la modification de code
 
 L’application est vouée à évoluer. Pour que cette évolution se passe bien, il faut garder une homogénéité dans le code.
-Lors de l’ajout et de la modification de code, veilles à bien respecter les règles mises en avant précédemment.
+Lors de l’ajout et de la modification de code, veille à bien respecter les règles mises en avant précédemment.
 
 ## Documenter son code
 
 Le développement, ce n’est pas que l’ajout ou la suppression de ligne de code. Il est aussi très important de documenter son code afin que les autres développeurs ne soient pas perdus une fois qu’il est demandé d’améliorer une feature créée par un collègue.
 
-Pour peu que ta feature soit en plus assez technique, il devient vite compliquée de la retravailler en cas de besoin.
+Pour peu que ta feature soit en plus assez technique, il devient vite compliqué de la retravailler en cas de besoin.
 
 Pour ce faire, il est demandé à chacun de nous de créer des minis documentations qui relatent d’une feature en particulier, en plus de l’ajout de documentation dans le code.
 
 # Pérenniser la qualité de l’application
 
-Afin de garder un oeil sur la qualité de l’application, nous avons utilisons un outil de relecture du code, qui nous permet de savoir si les nouvelles PR comportent des erreurs majeures, et ce qu’il faut modifier pour obtenir un code de bonne qualité.
+Afin de garder un oeil sur la qualité de l’application, nous utilisons un outil de relecture du code, qui nous permet de savoir si les nouvelles PR comportent des erreurs majeures, et ce qu’il faut modifier pour obtenir un code de bonne qualité.
 
-Tu trouveras l’analyse ici. A chaque nouveau commit, ou nouvelle PR, regardes les résultats de l’analyse pour savoir si tu n’as pas fait d’erreur majeure. Si l’analyse remonte de mauvaise résultat, corrige-les avant de passer à une autre feature.
+Tu trouveras l’analyse ici. A chaque nouveau commit, ou nouvelle PR, regardes les résultats de l’analyse pour savoir si tu n’as pas fait d’erreur majeure. Si l’analyse remonte de mauvais résultats, corrige-les avant de passer à une autre feature.
 
 Nous aimons aussi analyser les performances de notre application à l’aide de BlackFire. Cet outil nous permet de vérifier les performances de notre application. 
 
